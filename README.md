@@ -1,4 +1,4 @@
-# My system: IbonTanaw: Biodiversity Sightings Log
+# IbonTanaw: Biodiversity Sightings Log
 
 **Developer:** Jumar Ebal (BSIT-3C)
 
