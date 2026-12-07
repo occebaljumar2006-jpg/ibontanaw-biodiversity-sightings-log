@@ -321,7 +321,10 @@ function App() {
           <div className="nature-panel">
             <div className="brand">
               <div className="brand-icon">✦</div>
-              <span>IBONTANAW</span>
+              <div className="brand-text">
+                <span>IbonTanaw:</span>
+                <small>Biodiversity Sightings Log</small>
+              </div>
             </div>
 
             <div className="nature-content">
