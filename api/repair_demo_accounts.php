@@ -10,7 +10,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 $data = json_in();
 $providedToken = $data['token'] ?? '';
 
-$expectedHash = 'a60a60eeba339dd08ac9bbb29ff23413ea538b989de19d910e899424913de7bb';
+$expectedHash = '213c7c4613acd1d28f740da44557e3e6596f05ae43fd2f181a541d268acbf010';
 
 if (
     !is_string($providedToken) ||
