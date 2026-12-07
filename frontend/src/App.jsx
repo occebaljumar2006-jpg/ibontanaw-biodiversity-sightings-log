@@ -391,6 +391,17 @@ function App() {
               <p>
                 Authorized access for volunteer observers and biologists.
               </p>
+              <p>
+                <strong>Demo Accounts</strong>
+                <br />
+                Volunteer: volunteer@123.com
+                <br />
+                Password: Volunteer123!
+                <br />
+                Biologist: biologist@123.com
+                <br />
+                Password: Biologist123!
+              </p>
             </div>
           </div>
         </section>
