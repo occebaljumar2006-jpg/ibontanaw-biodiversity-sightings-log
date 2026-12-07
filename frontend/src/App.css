@@ -292,26 +292,62 @@ input {
   cursor: wait;
 }
 
+
 .login-note {
   display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  margin-top: 42px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  margin-top: 24px;
   padding-top: 20px;
   border-top: 1px solid #edf0e9;
 }
 
-.login-note span {
-  color: #648568;
-  font-size: 20px;
-}
-
-.login-note p {
+.login-note-intro {
   margin: 0;
   color: #899389;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.7;
 }
+
+.demo-accounts {
+  background: #f4f8f3;
+  border: 1px solid #dce8dc;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.demo-accounts h3 {
+  color: #245b3c;
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+
+.demo-account {
+  background: #ffffff;
+  border: 1px solid #e1eae0;
+  border-radius: 10px;
+  padding: 13px;
+}
+
+.demo-account + .demo-account {
+  margin-top: 10px;
+}
+
+.demo-account h4 {
+  color: #286443;
+  font-size: 13px;
+  margin: 0 0 9px;
+}
+
+.demo-account p {
+  color: #536357;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+
 
 .error {
   margin-top: 16px;
@@ -1094,4 +1130,59 @@ input {
   .pagination-controls button {
     padding: 10px 14px;
   }
+}
+
+
+/* Professional Demo Account Design */
+
+.login-note {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.login-note-intro {
+  color: #647568;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.demo-accounts {
+  background: #f4f8f3;
+  border: 1px solid #dce8dc;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.demo-accounts h3 {
+  color: #245b3c;
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+
+.demo-account {
+  background: #ffffff;
+  border: 1px solid #e1eae0;
+  border-radius: 10px;
+  padding: 13px;
+}
+
+.demo-account + .demo-account {
+  margin-top: 10px;
+}
+
+.demo-account h4 {
+  color: #286443;
+  font-size: 13px;
+  margin: 0 0 9px;
+}
+
+.demo-account p {
+  color: #536357;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 4px 0;
+  overflow-wrap: anywhere;
 }

@@ -387,21 +387,25 @@ function App() {
             </form>
 
             <div className="login-note">
-              <span>♧</span>
-              <p>
+              <p className="login-note-intro">
                 Authorized access for volunteer observers and biologists.
               </p>
-              <p>
-                <strong>Demo Accounts</strong>
-                <br />
-                Volunteer: volunteer@123.com
-                <br />
-                Password: Volunteer123!
-                <br />
-                Biologist: biologist@123.com
-                <br />
-                Password: Biologist123!
-              </p>
+
+              <div className="demo-accounts">
+                <h3>Demo Accounts</h3>
+
+                <div className="demo-account">
+                  <h4>Volunteer Observer</h4>
+                  <p>Email: volunteer@123.com</p>
+                  <p>Password: Volunteer123!</p>
+                </div>
+
+                <div className="demo-account">
+                  <h4>Biologist</h4>
+                  <p>Email: biologist@123.com</p>
+                  <p>Password: Biologist123!</p>
+                </div>
+              </div>
             </div>
           </div>
         </section>
